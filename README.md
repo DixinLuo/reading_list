@@ -6,7 +6,7 @@
 * _Jan. 11, 2027_ [](), (Jiaxin Zhang)
 * _Jan. 4, 2027_ [](), (Sidan Zhu)
 * _Dec. 28, 2026_ [](), (Jiamin Wang)
-* _Dec. 21, 2026_ [](), (Renchao Xie)
+* _Dec. 21, 2026_ [FunREC: Reconstructing Functional 3D Scenes from Egocentric Interaction Videos](https://functionalscenes.github.io/), (Renchao Xie)
 * _Dec. 7, 2026_ [Odysseus: Scaling VLMs to 100+ Turn Decision-Making in Games via Reinforcement Learning](https://odysseus-project.github.io/), (Hemeng Sun)
 * _Dec. 1, 2026_ [Reinforcement Learning from Intermediate Renders for Image-to-Code Generation](https://ir4rl.github.io/), (Shihang Xia)
 * _Nov. 24, 2026_ [RF-Solver and RF-Edit](https://arxiv.org/abs/2411.04746), [FireFlow](https://arxiv.org/pdf/2412.07517), and [SlerpFlow](https://arxiv.org/pdf/2607.21326), (Jiaxin Zhang)
